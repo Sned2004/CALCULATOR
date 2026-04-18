@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Computer Programs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="scanlines"></div>
+
+  <div class="terminal">
+
+    <!-- Title Bar -->
+    <div class="title-bar">
+      <div class="dots">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+      </div>
+      <span class="title-text">COMPUTER PROGRAMS</span>
+      <span class="title-right">SYS v1.0</span>
+    </div>
+
+    <!-- Main Body -->
+    <div class="body">
+
+      <!-- Prompt -->
+      <div class="prompt-row">
+        <span class="sym">$&gt;</span>
+        <span class="prompt-label">SELECT PROGRAM TO EXECUTE<span class="cursor">█</span></span>
+      </div>
+
+      <!-- Dropdown -->
+      <div class="field-block">
+        <label class="field-label" for="prog">// PROGRAM LIST</label>
+        <div class="sel-wrap">
+          <select id="prog">
+            <option value="">─── SELECT A PROGRAM ───</option>
+            <option value="1"> 01 │ Two Numbers: Sum · Difference · Product</option>
+            <option value="2"> 02 │ Celsius to Fahrenheit Converter</option>
+            <option value="3"> 03 │ Pythagorean Hypotenuse Calculator</option>
+            <option value="4"> 04 │ Area of Triangle Calculator</option>
+            <option value="5"> 05 │ Two Numbers Greater Than 10</option>
+            <option value="6"> 06 │ Which of the Two Numbers is Larger?</option>
+            <option value="7"> 07 │ Area Calculator EXTENDED</option>
+            <option value="8"> 08 │ Sum of 1–100</option>
+            <option value="9"> 09 │ Harmonic Series: 1+1/2+…+1/N</option>
+            <option value="10">10 │ 0 to 25: Square, Sq Root, 4th Power, 4th Root</option>
+            <option value="11">11 │ Sum of Squares from 1 to N</option>
+            <option value="12">12 │ Factorial Calculator</option>
+            <option value="13">13 │ Find the 1st Three Perfect Numbers</option>
+            <option value="14">14 │ Integer Solutions: 4x + 3y − 9z = 5</option>
+            <option value="15">15 │ e^x Calculator</option>
+            <option value="16">16 │ Area of Circle Inside a Square</option>
+            <option value="17">17 │ Area and Circumference of Any Circle</option>
+            <option value="18">18 │ Average, Smallest and Largest in an Array</option>
+            <option value="19">19 │ Reverse 10 Input Numbers</option>
+          </select>
+          <span class="sel-arrow">▼</span>
+        </div>
+      </div>
+
+      <!-- Dynamic Inputs -->
+      <div id="inputs"></div>
+
+      <!-- Buttons -->
+      <div id="btn-row" class="btn-row hidden">
+        <button id="run-btn" onclick="runCalc()">▶ EXECUTE</button>
+        <button id="clr-btn" onclick="clearAll()">✕ CLEAR</button>
+      </div>
+
+      <!-- Output -->
+      <div id="out-box" class="out-box hidden">
+        <div class="out-header">
+          <span>// OUTPUT</span>
+          <span id="out-status" class="status-ok">● OK</span>
+        </div>
+        <pre id="out"></pre>
+      </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <span>ENTER = RUN</span>
+      <span id="footer-prog">NO PROGRAM SELECTED</span>
+      <span>ESC = RESET</span>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
